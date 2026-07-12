@@ -1,0 +1,14 @@
+# Dataset
+mini_speech_commands/
+
+# macOS files
+__MACOSX/
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
