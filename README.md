@@ -1,2 +1,1 @@
-# Distance-Based-Speech-Recognition-using-FFT
-A Python-based speech recognition project that classifies spoken commands using Fast Fourier Transform (FFT) feature extraction and a distance-based classification approach. The system processes audio signals, extracts spectral features, computes class prototypes from the training set, and predicts the closest matching speech command
+This project implements a simple speech recognition system using digital signal processing techniques and a distance-based classifier. Instead of using deep learning, the model extracts frequency-domain features from audio signals using the Fast Fourier Transform (FFT) and classifies speech commands by measuring their similarity to the average feature vector of each class.
